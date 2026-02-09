@@ -39,7 +39,6 @@ async def update_task(
     task = await TaskService.get_task(db, task_id, user_id)
     return await TaskService.update_task(db, task, data)
 
-#ask if only specific user can delett his?
 @router.delete("/{task_id}")    
 async def delete_task(
     task_id: int,
